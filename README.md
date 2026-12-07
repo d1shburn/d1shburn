@@ -1,10 +1,10 @@
-![Ink-drawn mountains beneath a lavender moon](.github/assets/profile-banner.webp)
+<picture>
+  <source media="(max-width: 640px)" srcset=".github/assets/profile-banner-narrow.webp">
+  <img src=".github/assets/profile-banner.webp" alt="d1shburn — C# developer · .NET, Unity, NixOS">
+</picture>
 
-# d1shburn
-
-**C# developer** · .NET, Unity, NixOS
-
-## Projects
-
-- [**shinonome-shell**](https://github.com/d1shburn/shinonome-shell) — A Wayland desktop shell built with Quickshell.
-- [**eac-nix**](https://github.com/d1shburn/eac-nix) — Declarative Easy Anti-Cheat support for NixOS with signed kernels and Secure Boot integration.
+<p align="center">
+  <a href="https://t.me/d1shburn"><img src=".github/assets/link-telegram.svg" alt="Telegram @d1shburn"></a>
+  <a href="https://www.reddit.com/user/d1shburn/"><img src=".github/assets/link-reddit.svg" alt="Reddit u/d1shburn"></a>
+  <a href="https://t.me/d1shburn_unity"><img src=".github/assets/link-unity.svg" alt="Unity channel on Telegram @d1shburn_unity"></a>
+</p>

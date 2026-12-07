@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="40" viewBox="0 0 130 40">
+  <rect x=".5" y=".5" width="129" height="39" rx="19.5" fill="#362347" stroke="#9670b5"/>
+  <path fill="#d9baf7" d="m13 19 14-5-3 13-4-4-2 2v-4l6-5-7 4z"/>
+  <text x="31" y="24.5" fill="#f3ebfa" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Unity channel</text>
+</svg>
