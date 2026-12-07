@@ -25,7 +25,7 @@ jobs:
 
       - name: Commit changed avatar
         run: |
-          git add -- .github/assets/card-avatar.svg
+          git add -- .github/assets/graphite/card-avatar.svg
           if git diff --cached --quiet; then
             exit 0
           fi

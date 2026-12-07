@@ -7,7 +7,7 @@ from urllib.request import urlopen
 
 AVATAR_URL = "https://avatars.githubusercontent.com/u/180049937?s=320"
 MAX_BYTES = 4 * 1024 * 1024
-ASSET = Path(__file__).with_name("assets") / "card-avatar.svg"
+ASSET = Path(__file__).with_name("assets") / "graphite" / "card-avatar.svg"
 
 
 def main():
