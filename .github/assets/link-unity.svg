@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="280" height="102" viewBox="0 0 280 102">
-  <path fill="#252032" d="M0 0h280v70a32 32 0 0 1-32 32H0z"/>
-  <rect x="8" y="24" width="224" height="50" rx="25" fill="#584052"/>
-  <g fill="#ffdaec">
+  <path fill="#222428" d="M0 0h280v70a32 32 0 0 1-32 32H0z"/>
+  <rect x="8" y="24" width="224" height="50" rx="25" fill="#4b5057"/>
+  <g fill="#f2f3f5">
     <path d="m26 48 21-8-4 19-6-5-4 3v-6l9-7-11 6z"/>
     <text x="54" y="57" font-family="Roboto, 'DejaVu Sans', sans-serif" font-size="21" font-weight="600">Unity Channel</text>
   </g>

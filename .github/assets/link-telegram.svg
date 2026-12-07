@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="280" height="102" viewBox="0 0 280 102">
-  <path fill="#252032" d="M0 0h280v102H32A32 32 0 0 1 0 70z"/>
-  <rect x="48" y="24" width="224" height="50" rx="25" fill="#d8c0fa"/>
-  <g fill="#38234f">
+  <path fill="#222428" d="M0 0h280v102H32A32 32 0 0 1 0 70z"/>
+  <rect x="48" y="24" width="224" height="50" rx="25" fill="#c5cad1"/>
+  <g fill="#292d33">
     <path d="m75 48 21-8-4 19-6-5-4 3v-6l9-7-11 6z"/>
     <text x="111" y="57" font-family="Roboto, 'DejaVu Sans', sans-serif" font-size="23" font-weight="600">Telegram</text>
   </g>
