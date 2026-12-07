@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="608" height="144" viewBox="0 0 608 144">
+  <path fill="#252032" d="M0 0h608v144H0z"/>
+  <rect x="463" y="46" width="130" height="68" rx="34" fill="#453658" transform="rotate(-27 528 80)"/>
+  <rect x="504" y="73" width="91" height="46" rx="23" fill="#66507e" transform="rotate(-27 549.5 96)"/>
+  <path fill="#eabae0" d="M482 22c0 10 7 17 17 17-10 0-17 7-17 17 0-10-7-17-17-17 10 0 17-7 17-17z"/>
+  <g font-family="Roboto, 'DejaVu Sans', sans-serif">
+    <text x="34" y="71" fill="#f3eafd" font-size="61" font-weight="700" letter-spacing="-2">d1shburn</text>
+    <text x="37" y="115" fill="#d8c0fa" font-size="30" font-weight="500">C# Developer</text>
+  </g>
+</svg>
